@@ -21,18 +21,6 @@ Existing VR painting applications are usually tied to predefined static canvases
   <img src="img/watch-demo.svg" width="220" alt="Watch demo">
 </a>
 
-## Visual materials
-
-| ![System functional scheme](img/scheme-en.png) |
-|---|
-| System functional scheme |
-| ![System sequence diagram](img/flow-en.png) |
-| System sequence diagram |
-| ![Painting](img/painting.png) |
-| Painting process |
-| ![Color picker menu](img/color.png) |
-| Color picker menu |
-
 ## How it works
 
 The system has three managers: `RTPool` manages render targets during active painting, `TexPool` manages the pool of temporary textures (the active cache), and `CompressedDataMap` manages the dictionary of compressed data (the inactive cache). Mip levels are generated for the active cache, and the data of the inactive cache is compressed.
@@ -64,3 +52,15 @@ The method depends on texel density. It works well for enclosed spaces with many
 ## Running the demo scene
 
 Download the archive from the Releases section of this repository, unpack it, connect the VR headset in PCVR mode and run the game's executable.
+
+## Visual materials
+
+| ![System functional scheme](img/scheme-en.png) |
+|---|
+| System functional scheme |
+| ![System sequence diagram](img/flow-en.png) |
+| System sequence diagram |
+| ![Painting](img/painting.png) |
+| Painting process |
+| ![Color picker menu](img/color.png) |
+| Color picker menu |
